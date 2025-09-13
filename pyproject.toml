@@ -1,0 +1,12 @@
+[project]
+name = "langsmith-evaluation-exercise"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langsmith>=0.4.27",
+    "openai>=1.107.2",
+    "openevals>=0.1.0",
+    "python-dotenv>=1.1.1",
+]
